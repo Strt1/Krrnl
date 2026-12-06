@@ -1,0 +1,21 @@
+[package]
+name = "chargewatch"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+macroquad = "0.4"
+
+[lib]
+crate-type = ["cdylib"]
+
+[package.metadata.android]
+package = "id.krrnl.chargewatch"
+build_targets = ["aarch64-linux-android"]
+
+[package.metadata.android.application]
+label = "ChargeWatch"
+
+[package.metadata.android.sdk]
+target = 35
+min = 23
