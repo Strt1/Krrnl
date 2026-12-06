@@ -14,5 +14,5 @@ Target FPS	Configuration String	Key
 TECHNICAL SPECIFICATIONS
 - **Device:** Snapdragon 865 (SDM865)
 
-
+fastcharging enabled 66w
 
